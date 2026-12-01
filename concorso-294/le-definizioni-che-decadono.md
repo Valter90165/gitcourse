@@ -778,3 +778,68 @@ diverso**.
 | **stimare** / **spiegare** | si **stimano** i coefficienti · si **spiega** la variabilita' |
 | **R quadro** / **R quadro corretto** | descrive **un** modello · **confronta** modelli con numero **diverso** di variabili |
 | **linea** di poverta' / **retta** | dopo quattro ore di regressione ha detto «sotto la retta». Si chiama **linea di poverta'** |
+
+---
+
+## COPPIE GEMELLE AGGIUNTE FRA IL 28 NOVEMBRE E IL 1 DICEMBRE
+
+Le ultime nove. Tutte nate da uno scambio reale, non ipotizzate.
+
+### Statistica economica
+
+| | |
+|---|---|
+| **variazione congiunturale** / **variazione tendenziale** | congiunturale = confronto col **periodo immediatamente precedente** (agosto su luglio) · tendenziale = confronto con lo **stesso periodo dell'anno prima** (agosto 2026 su agosto 2025). *Invertita cinque volte. Sistemata il 30 novembre col grafico del calendario.* **REGOLA MECCANICA: parlando della tendenziale e' vietata la parola «trend».** |
+| **trend** (componente) / **tendenziale** (confronto) | il **trend** e' una delle quattro componenti della serie storica, accanto a stagionalita', ciclicita' e accidentalita' · la **tendenziale** e' un confronto fra due date. **Non hanno alcun rapporto fra loro**: si somigliano solo nel suono. |
+| **stima congiunturale** / **variazione congiunturale** *(1 dicembre)* | la **stima** congiunturale e' un **dato prodotto in fretta** mentre il fenomeno e' ancora in corso, con informazione incompleta, e per questo **poi rivisto** · la **variazione** congiunturale e' un **confronto** mese su mese. In «stima congiunturale» la parola non significa «mese su mese»: significa **congiuntura**, lo stato corrente dell'economia. |
+
+### Contabilita' pubblica
+
+| | |
+|---|---|
+| **preventivo** (controllo) / **preventivo** (bilancio) | **controllo preventivo** = esercitato **prima che l'atto divenga efficace** · **bilancio preventivo** = il bilancio **di previsione**. Stessa parola, due mondi. *29 novembre: la confusione fra i due bloccava il blocco Corte dei conti, non il concetto di controllo.* |
+| **i quattro saldi — aggiornamento della regola** | anchorato *indebitamento netto* col grafico, **l'elemento che cadeva e' diventato «risparmio pubblico»**: l'unico dei quattro il cui nome non parla di debito. Il 1 dicembre non e' caduto nessuno dei quattro. |
+
+### Econometria e data science
+
+| | |
+|---|---|
+| **esogeneita'** / **assenza di AUTOcorrelazione** *(1 dicembre)* | esogeneita' = errori **con le X** · autocorrelazione = errori **fra loro**. **Il prefisso *auto* e' tutto cio' che distingue le due ipotesi**: senza quel prefisso si nomina l'ipotesi sbagliata. |
+| **multicollinearita'** / **multicollinearita' PERFETTA** *(1 dicembre)* | un po' di collinearita' c'e' sempre e **gonfia soltanto gli errori standard** · quella **perfetta** impedisce il calcolo: la stima non e' imprecisa, **non esiste**. |
+| **precisione** / **recall** *(1 dicembre)* | la **precisione** guarda **quello che ho fatto io** (fra i casi che ho segnalato, quanti erano veri) · il **recall** guarda **quello che c'era** (fra i casi veri, quanti ne ho trovati). *Ancora: io / la realta'.* |
+| **IS** / **LM** *(1 dicembre)* | **IS** = *Investment-Saving*, mercato dei **beni**, la muove la politica **fiscale** · **LM** = *Liquidity-Money*, mercato della **moneta**, la muove la politica **monetaria**. **LM contiene la parola «Money»**: e' l'ancora. *Scambiata sulla domanda della LM ripida, pur avendola detta giusta il 29 novembre.* |
+
+### Valutazione delle politiche pubbliche
+
+| | |
+|---|---|
+| **impatto** / **esito** *(1 dicembre)* | il **controfattuale** e' l'**ESITO** che si sarebbe avuto senza la politica · l'**impatto** e' la **DIFFERENZA** fra esito osservato ed esito controfattuale. **Test: se la politica non la applichi, un impatto non c'e'.** Quindi la parola non puo' essere «impatto». |
+
+### Diritto amministrativo
+
+| | |
+|---|---|
+| **«in maniera diversa»** / **«per un FINE diverso»** *(1 dicembre)* | lo **sviamento di potere** non e' il potere usato in maniera diversa: e' il potere usato **per un fine diverso** da quello per cui la legge lo attribuisce. **La deviazione e' dello SCOPO, non del modo.** |
+
+### Scienza delle finanze
+
+| | |
+|---|---|
+| **Pareto-efficiente** / **equo** *(1 dicembre)* | un'allocazione in cui **una persona ha tutto** puo' essere perfettamente Pareto-efficiente. **L'efficienza non dice una parola sulla giustizia della distribuzione**: e' la ragione per cui serve il secondo teorema. *Se te lo dicono e annuisci, hai perso il secondo teorema. Dillo tu per prima.* |
+
+---
+
+## LE TRE PAROLE DEL 2 DICEMBRE
+
+Nate tutte nella simulazione del giorno prima. Sono tre sostituzioni di **una
+parola sola**, e ciascuna trasforma una risposta imprecisa in una risposta
+esatta.
+
+| invece di | **di'** | dove |
+|---|---|---|
+| in maniera diversa | **per un FINE diverso** | eccesso di potere / sviamento |
+| l'impatto che avremmo avuto senza la politica | l'**ESITO** che si sarebbe avuto senza la politica | controfattuale |
+| la politica fiscale sposta la LM | la politica fiscale sposta la **IS** | IS-LM, spiazzamento |
+
+**E una quarta, di lingua, non di contenuto:** «gli **investimenti privati si
+riducono**», non «gli investitori non investono».
