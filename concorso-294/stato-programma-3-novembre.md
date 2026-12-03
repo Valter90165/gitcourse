@@ -1092,3 +1092,49 @@ destagionalizzazione**. E' li' che sta il rischio, non nel pubblico impiego.
 
 **Da richiedere domani:** poteri istruttori · eIDAS · i tre tipi di giurisdizione ·
 UPB · i quattro saldi · il residuo (punto e retta) · Musgrave · le quattro fonti dell'art. 119.
+
+---
+---
+
+# ESITO — 2 DICEMBRE 2026
+
+## **ORALE SUPERATO. VOTO: 24,5 / 30.** *(soglia 21)*
+
+| | |
+|---|---|
+| scritto | **21** |
+| simulazione del 1 dicembre (10 domande a freddo) | media **22,7** |
+| **orale** | **24,5** |
+
+**Il dato piu' significativo: il voto reale e' superiore alla media della
+simulazione.** Quasi tutti perdono punti fra la preparazione e la stanza. Qui
+sono stati guadagnati quasi due punti sotto pressione, e quattro rispetto allo
+scritto.
+
+## Che cosa ha funzionato, per memoria
+
+1. **Chiedere la riformulazione invece di annuire.** «Non ho capito»,
+   «spiegami in parole semplici», «step by step» — decine di volte, anche alla
+   quinta spiegazione. E' il comportamento che ha sbloccato congiunturale /
+   tendenziale (cinque passaggi), lo spiazzamento (da 21 a 29) e l'eccesso di
+   potere (12 → 27 in quattro passate).
+2. **I grafici su richiesta.** Sette costruiti, ognuno ha sbloccato un
+   argomento che tre spiegazioni verbali non avevano sbloccato.
+3. **Il suo istinto sulla resa.** Cinque volte su cinque, quando ha detto
+   «secondo me questo lo chiedono», aveva ragione lei contro il mio ordine di
+   priorita'. Ultima conferma il 1 dicembre: ha chiesto gli indici di
+   posizione perche' erano usciti il 27 novembre alle 15:06.
+4. **La regola del termine dato per scontato.** Quando una cosa non entrava
+   dopo tre spiegazioni, il problema era sempre una parola presupposta — non
+   il concetto: «distorto», «spesa in disavanzo», «preventivo», «perdita /
+   leakage».
+5. **Meccanismi contro elenchi.** Misurato il 28 novembre su materiale di
+   freschezza identica: meccanismo 27, elenco 14. I meccanismi tengono anche
+   a freddo; gli elenchi no. Da cui: per i meccanismi spiegare, per gli
+   elenchi far ripetere — e il giorno dopo, non subito.
+
+## Le tre regole dell'ultimo giorno, confermate dall'esito
+
+- contare quante cose chiede la domanda
+- non annunciare mai un buco: chiudere la frase e andare avanti
+- attacco → articolazione → un esempio → conseguenza, **e poi fermarsi**
